@@ -1,0 +1,19 @@
+Optodrum Monitor 离线安装说明
+================================
+
+适用系统：普通 Intel/AMD 处理器的 64 位 Windows 10/11。
+
+1. 把整个项目文件夹复制到 Windows；不要遗漏 wheels 和 offline_python 文件夹。
+2. 双击 setup_offline_windows.bat，等待出现：
+   [OK] Offline setup completed successfully.
+3. 打开 Optodrum 并进入实时画面。
+4. 双击 start_monitor.bat。
+5. 首次框选圆形平台并按 Enter 确认；随后在应用列表中点击 Optodrum/Stimulus 控制窗口。
+
+窗口选择快捷键：F6 重新选择目标窗口；F7 只测试焦点切换，不发送空格。
+
+程序首次默认 dry-run=true，不会发送空格。先完成模拟测试；确认检测可靠后，
+按 F10 关闭 dry-run，再按 Ctrl+F8 同步“正在运行”，最后按 F8 武装。
+
+如果 setup 报 Checksum mismatch，表示复制过程中安装文件损坏，请重新复制整个文件夹。
+如果设备是 Windows ARM64 或 32 位 Windows，这套离线包不能使用。

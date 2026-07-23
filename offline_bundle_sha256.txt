@@ -1,0 +1,15 @@
+# Optodrum Monitor offline bundle: Windows x64 / CPython 3.11
+f5c2e361bff4a23fd2b01749a941acf9178cdde891c0354a88a10672398ecc9f  wheels/mouseinfo-0.1.3-py3-none-any.whl
+e79f428899280e7e64e38365b5bfed683851ebea807eeaeadaf06eb8e0d67197  wheels/mss-10.2.0-py3-none-any.whl
+1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147  wheels/numpy-2.4.6-cp311-cp311-win_amd64.whl
+423d934c9fafb91aad38edf26efb46da91ffbc05f3f59c4b0c72e699720706f5  wheels/opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl
+8e95e1385e4998ae9694eeaa4730ba5457ff61185b3a55e2e7bea0880aef452a  wheels/pillow-12.3.0-cp311-cp311-win_amd64.whl
+be159a0470cd6b9dfef81cb18e0754558d9a585c6b79017ad0e4db4abcf9c935  wheels/pyautogui-0.9.54-py3-none-any.whl
+0e7ff106d8288e75edfde9bdcfd8225d72e742ce8ebc1bc470256567d5353a1c  wheels/pygetwindow-0.0.9-py3-none-any.whl
+5de8ec19bca2ca7e6c09d39c817c83f17c75cee80275235f43a9931db699f73b  wheels/pymsgbox-2.0.1-py3-none-any.whl
+299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273  wheels/pyperclip-1.11.0-py3-none-any.whl
+d07f82532cbc23359bbb7c22cd4d43e1d309c8dc9bcd538a4d1413e4b080fe14  wheels/pyrect-0.2.0-py2.py3-none-any.whl
+95f07829b4463d04c998579ce5cdc843691d2e8e986904d994bf169d0a2f2f17  wheels/pyscreeze-1.0.1-py3-none-any.whl
+9ebcc9c6331dce192b787c96a99689a8b40570988d2cb6b0d9efe97b75916af3  wheels/pytweening-1.2.0-py3-none-any.whl
+d11417d84412f859b722fad0841b3614459ed0047f7542d8362e77884f6b6e8a  wheels/pywin32-312-cp311-cp311-win_amd64.whl
+5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde  offline_python/python-3.11.9-amd64.exe
